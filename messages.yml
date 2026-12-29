@@ -1,0 +1,98 @@
+prefix: "&8[&bSilverite&8] &r"
+
+help:
+  header: "&bSilverite Miner"
+  spawn: "&f/miner spawn <ore|station|smelter> &7- pasang objek"
+  pickaxe: "&f/miner pickaxe &7- atur pickaxe yang diizinkan"
+  wand: "&f/miner wand &7- tongkat washing zone"
+  remove: "&f/miner remove &7- hapus objek/zona yang dilihat"
+  reload: "&f/miner reload &7- muat ulang config"
+
+command:
+  no-permission: "&cKamu tidak punya izin."
+  players-only: "&cCommand ini hanya untuk pemain."
+  reloaded: "&aConfig dimuat ulang."
+  spawn-usage: "&e/miner spawn <ore|station|smelter>"
+  removed: "&aObjek {type} dihapus."
+  nothing: "&cLihat objek Silverite atau air di washing zone (jarak 6 blok)."
+
+spawn:
+  done: "&aObjek {type} dipasang."
+  model-missing: "&cModel '{model}' belum terdaftar di ModelEngine. Cek folder blueprints lalu /meg reload."
+  model-failed: "&cModelEngine gagal memasang model '{model}'. Cek console."
+  no-ground: "&cTidak ada tanah di bawahmu."
+  overlap: "&cArea ini bertabrakan dengan objek Silverite lain."
+  occupied: "&e{count} blok di area sudah terisi; model bisa terlihat menembusnya."
+
+busy: "&cSedang dipakai."
+need: "&cBahan kurang: &f{items}"
+success: "&aBerhasil! &f+{rewards}"
+instruction: "&eKlik kiri saat pointer di zona biru: &f{hits}x &euntuk berhasil, batas {time} detik."
+
+fail:
+  miss: "&cHit meleset, gagal."
+  timeout: "&cWaktu habis, gagal."
+  moved: "&cKamu bergerak, dibatalkan."
+  damaged: "&cKamu terkena damage, dibatalkan."
+  cancelled: "&cDibatalkan."
+  disconnect: "&cDibatalkan."
+  death: "&cDibatalkan."
+  invalid: "&cSyarat tidak lagi terpenuhi, dibatalkan."
+  shutdown: "&cDibatalkan karena reload server."
+
+materials:
+  kept: "&7Bahanmu tetap aman di inventory."
+  consumed: "&cBahan hangus."
+
+error:
+  reward: "&cReward tidak ditemukan. Hubungi admin."
+  config: "&cConfig input belum benar. Hubungi admin."
+  database: "&cGagal menyimpan data. Cek console."
+
+mining:
+  no-pickaxes: "&cAdmin belum mengatur pickaxe (/miner pickaxe)."
+  wrong-pickaxe: "&cPegang pickaxe yang diizinkan."
+  cooldown: "&eOre Chunk bisa ditambang lagi dalam {seconds} detik."
+
+washing:
+  not-in-zone: "&cKamu harus berada di washing zone."
+
+wand:
+  name: "&bWashing Wand"
+  lore1: "&7Klik kiri: posisi 1"
+  lore2: "&7Klik kanan: posisi 2"
+  given: "&aWashing Wand diberikan."
+  pos: "&aPosisi {n}: &f{x}, {y}, {z}"
+  no-target: "&cArahkan ke blok atau air (maks. 6 blok)."
+
+zone:
+  diff-world: "&cKedua posisi harus di world yang sama."
+  too-big: "&cZona terlalu besar (maks. {max} blok)."
+  no-water: "&cZona harus berisi minimal {min} blok air."
+  created: "&aWashing zone {id} disimpan ({water} blok air)."
+  removed: "&aWashing zone {id} dihapus."
+
+gui:
+  process: "&a&lPROSES"
+  need: "&7Butuh: &f{items}"
+  capacity: "&7Kapasitas: &f{capacity}"
+  close: "&cTutup"
+  invalid-item: "&cItem itu bukan bahan proses ini."
+
+pickaxe:
+  invalid: "&cItem itu bukan pickaxe."
+  duplicate: "&ePickaxe itu sudah ada di daftar."
+  saved: "&aDaftar disimpan ({count} pickaxe)."
+  info-title: "&bAllowed Pickaxe"
+  info-add: "&7Klik item di inventory untuk menambah"
+  info-remove: "&7Klik item di daftar untuk menghapus"
+  save: "&a&lSIMPAN"
+
+hud:
+  hint: "&7Klik kiri di zona biru"
+  success: "&a&l{activity} COMPLETE!"
+  failed: "&c&lFAILED"
+  channel-mining: "Menambang... jangan bergerak"
+  channel-river-washing: "Mencuci... jangan bergerak"
+  channel-station-washing: "Mencuci... jangan bergerak"
+  channel-smelting: "Melebur... jangan bergerak"

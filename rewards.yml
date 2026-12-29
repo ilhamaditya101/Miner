@@ -1,0 +1,20 @@
+# Reward tiap aktivitas, terpisah dari bahan input.
+# type: VANILLA (material) atau MMOITEMS (item.type + item.id). Boleh lebih dari satu entri.
+
+rewards:
+  mining:
+    - type: MMOITEMS
+      item: {type: MATERIAL, id: SILVERITE_ORE}
+      amount: 2
+  river-washing:
+    - type: VANILLA
+      material: IRON_NUGGET
+      amount: 8
+  station-washing:
+    - type: MMOITEMS
+      item: {type: MATERIAL, id: CLEAN_SILVERITE}
+      amount: 2
+  smelting:
+    - type: MMOITEMS
+      item: {type: MATERIAL, id: SILVERITE_INGOT}
+      amount: 1

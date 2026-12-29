@@ -1,0 +1,24 @@
+# GUI. Slot dihitung dari 0. capacity = jumlah maksimum bahan pertama per proses.
+
+washing-station:
+  title: "&8Washing Station"
+  rows: 3
+  input-slots: [10, 11]
+  process-slot: 13
+  output-slot: 15
+  close-slot: 22
+  capacity: 2
+  exclusive: true     # satu pemain per station pada satu waktu
+
+smelter:
+  title: "&8Smelter"
+  rows: 3
+  input-slots: [10, 11]
+  process-slot: 13
+  output-slot: 15
+  close-slot: 22
+  capacity: 3
+  exclusive: true
+
+pickaxe:
+  title: "&8Allowed Pickaxe"

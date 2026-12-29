@@ -1,0 +1,50 @@
+# model-id = nama file .bbmodel di plugins/ModelEngine/blueprints (tanpa ekstensi)
+# offset-* = geser posisi visual (blok), tidak memengaruhi collision
+
+models:
+  ore:
+    model-id: silverite_ore
+    scale: 1.0
+    offset-x: 0.0
+    offset-y: 0.0
+    offset-z: 0.0
+  washing-station:
+    model-id: silverite_washing_station
+    scale: 1.0
+    offset-x: 0.0
+    offset-y: 0.0
+    offset-z: 0.0
+  smelter:
+    model-id: silverite_smelter
+    scale: 1.0
+    offset-x: 0.0
+    offset-y: 0.0
+    offset-z: 0.0
+
+# Blok diisi barrier jika box menutupinya minimal sebesar ini pada tiap sumbu.
+collision-min-coverage: 0.5
+
+# Koordinat lokal model: x kanan/kiri, z negatif = depan, y dari dasar model.
+# Satu box (width/height/depth) atau beberapa box (boxes:).
+collision:
+  ore:
+    enabled: true
+    width: 1.0
+    height: 1.0
+    depth: 1.0
+    offset-x: 0.0
+    offset-y: 0.0
+    offset-z: 0.0
+  washing-station:
+    enabled: true
+    width: 3.0
+    height: 2.0
+    depth: 2.0
+    offset-x: 0.0
+    offset-y: 0.0
+    offset-z: 0.0
+  smelter:
+    enabled: true
+    boxes:
+      - {width: 3.0, height: 2.0, depth: 3.0, offset-x: 0.0, offset-y: 0.0, offset-z: 0.0}
+      - {width: 1.0, height: 1.0, depth: 1.0, offset-x: 0.0, offset-y: 2.0, offset-z: 0.0}

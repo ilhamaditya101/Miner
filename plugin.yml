@@ -1,0 +1,25 @@
+name: SilveriteMiner
+version: '${version}'
+main: com.silverite.miner.SilveriteMiner
+api-version: '1.20'
+description: Mining, washing, dan smelting Silverite
+softdepend: [ModelEngine, MythicLib, MMOItems, BetterHud, PlaceholderAPI, ItemsAdder]
+commands:
+  miner:
+    description: Command utama Silverite Miner
+    usage: /miner [spawn|pickaxe|wand|remove|reload]
+permissions:
+  silveriteminer.admin:
+    description: Semua command admin
+    default: op
+    children:
+      silveriteminer.spawn: true
+      silveriteminer.pickaxe: true
+      silveriteminer.wand: true
+      silveriteminer.remove: true
+      silveriteminer.reload: true
+  silveriteminer.spawn: {default: op}
+  silveriteminer.pickaxe: {default: op}
+  silveriteminer.wand: {default: op}
+  silveriteminer.remove: {default: op}
+  silveriteminer.reload: {default: op}

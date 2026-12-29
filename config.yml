@@ -1,0 +1,83 @@
+# Silverite Miner - pengaturan utama. Terapkan perubahan dengan /miner reload
+
+minigame:
+  timer: 15               # batas waktu (detik), 3-99
+  base-sweep-ticks: 48    # waktu pointer menyeberang bar pada speed 1.0 (20 tick = 1 detik)
+  cancel-on-damage: true
+  latency-compensation:
+    enabled: true         # nilai klik memakai posisi pointer yang dilihat pemain (berdasarkan ping)
+    max-ms: 250
+  mining:
+    pointer-speed: 1.0
+    target-size: 15       # persen lebar bar (dibulatkan ke 40 slot)
+  river-washing:
+    pointer-speed: 1.0
+    target-size: 15
+  station-washing:
+    pointer-speed: 2.0
+    target-size: 7
+  smelting:
+    pointer-speed: 1.0
+    target-size: 15
+
+processing:
+  mining:
+    hits: 3               # jumlah hit yang harus kena (1-5)
+    allowed-misses: 0     # 0 = sekali meleset langsung gagal
+    channel-seconds: 4    # fase "jangan bergerak" setelah hit; 0 = reward langsung
+    max-move: 0.6         # jarak gerak maksimum (blok) pada fase itu
+    cooldown-seconds: 5   # per pemain per Ore Chunk
+    consume-on-fail: false
+    consume-on-cancel: false
+    input: []             # bahan untuk mining (kosong = tidak perlu)
+  river-washing:
+    hits: 3
+    allowed-misses: 0
+    channel-seconds: 4
+    max-move: 1.5         # lebih longgar karena arus air
+    consume-on-fail: false
+    consume-on-cancel: false
+    input:
+      type: MMOITEMS
+      item:
+        type: MATERIAL
+        id: SILVERITE_ORE
+      amount: 1
+  station-washing:
+    hits: 1               # speed 2.0 + target 7% sudah sulit; naikkan jika ingin
+    allowed-misses: 0
+    channel-seconds: 4
+    max-move: 0.6
+    consume-on-fail: false
+    consume-on-cancel: false
+    input:
+      type: MMOITEMS
+      item:
+        type: MATERIAL
+        id: SILVERITE_ORE
+      amount: 2
+  smelting:
+    hits: 3
+    allowed-misses: 0
+    channel-seconds: 5
+    max-move: 0.6
+    consume-on-fail: false
+    consume-on-cancel: false
+    input:
+      - type: MMOITEMS
+        item:
+          type: MATERIAL
+          id: CLEAN_SILVERITE
+        amount: 3
+      # Contoh bahan tambahan (capacity dihitung dari bahan pertama):
+      # - type: VANILLA
+      #   material: COAL
+      #   amount: 1
+
+hud:
+  mode: auto              # auto | betterhud | actionbar
+  auto-install: true      # salin file HUD ke plugins/BetterHud jika belum ada
+
+entity:
+  on-missing: mark        # entity hilang: mark | remove | respawn
+  remove-orphans: false   # hapus entity bertanda Silverite yang tidak ada di database

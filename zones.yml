@@ -1,0 +1,6 @@
+# Aturan washing zone. Koordinat zona disimpan di data.db (dibuat dengan /miner wand).
+settings:
+  require-sneak: true    # sneak + klik kanan pada air
+  player-margin: 2.0     # pemain boleh berdiri sejauh ini dari tepi zona
+  min-water-blocks: 4
+  max-volume: 20000
